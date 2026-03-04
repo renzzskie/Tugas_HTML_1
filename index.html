@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title> My Profil Pribadi Gweh - Rendy</title>
+</head>
+<body>
+
+    <!-- INI HEADER -->
+    <header>
+        <h1>My Profil Pribadi Gweh</h1>
+        <p><strong>Nama Lengkap:</strong> Rendy Wahyu Islami</p>
+        <p><strong>Nama Panggilan:</strong> Rendy</p>
+        <p><strong>NIM:</strong> F1D02410133</p>
+        <p><strong>Prodi:</strong> Teknik Informatika</p>
+    </header>
+
+    <!-- INI NAVIGATION -->
+    <nav>
+        <a href="#tentang">Tentang</a> |
+        <a href="#pendidikan">Pendidikan</a> |
+        <a href="#kontak">Kontak</a> |
+        <a href="#keahlian">Keahlian & Life Updates</a>
+    </nav>
+
+    <!-- INI MAIN CONTENT -->
+    <main>
+
+        <!-- INI SECTION TENTANG -->
+        <section id="tentang">
+            <h2>About Me</h2>
+            <img src="aing.jpeg" alt="gweh Rendy" width="200">
+            <p>
+                Saya adalah mahasiswa <em>Teknik Informatika</em> yang tertarik pada
+                <strong>web development</strong>, desain, dan teknologi masa depan.
+            </p>
+
+        </section>
+
+        <!-- INI SECTION PENDIDIKAN -->
+        <section id="pendidikan">
+            <h3>Riwayat Pendidikan</h3>
+
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Tahun</th>
+                    <th>Institusi</th>
+                    <th>Jurusan</th>
+                </tr>
+                <tr>
+                    <td>2015 - 2018</td>
+                    <td>SDN 1 Puyung</td>
+                    <td>Umum</td>
+                </tr>
+                <tr>
+                    <td>2018 - 2021</td>
+                    <td>MTSn 2 Lombok Tengah</td>
+                    <td>Umum</td>
+                <tr>
+                    <td>2021 - 2024</td>
+                    <td>SMAN 1 Praya</td>
+                    <td>IPA</td>
+                </tr>
+                <tr>
+                    <td>2024 - Sekarang</td>
+                    <td>Universitas Mataram</td>
+                    <td>Teknik Informatika</td>
+                </tr>
+                
+            </table>
+        </section>
+
+        <!-- SECTION FORM -->
+        <section id="kontak">
+            <h3>Form Kontak</h3>
+
+            <form>
+                <fieldset>
+                    <legend>Informasi Kontak</legend>
+                    <p>Silakan isi form di bawah ini untuk menghubungi saya.</p>
+                    <label>Nama Lengkap:</label><br>
+                <input type="text"><br><br>
+
+                <label>Email:</label><br>
+                <input type="email"><br><br>
+
+
+                <label>Tanggal Lahir:</label><br>
+                <input type="date"><br><br>
+
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" name="jk"> Laki-laki
+                <input type="radio" name="jk"> Perempuan<br><br>
+
+                <label>Hobi:</label><br>
+                <input type="checkbox"> Coding
+                <input type="checkbox"> Desain
+                <input type="checkbox"> Editing
+                <input type="checkbox"> Lainnya<br><br>
+
+                <label for="kota">Kota:</label><br>
+                <select name="kota" id="kota">
+                    <option value="">-- Pilih Kota --</option>
+                    <option value="mataram">Mataram</option>
+                    <option value="bima">Bima</option>
+                    <option value="praya">Praya</option>
+                    <option value="dompu">Dompu</option>
+                    <option value="sumbawa">Sumbawa</option>
+                </select>
+                <br><br>
+                <label for="masukkan pesan">Pesan:</label><br>
+                <textarea name="pesan" id="masukkan pesan" rows="4" cols="30"></textarea><br><br>
+                
+                </fieldset>
+                <input type="submit" value="Kirim">
+                <input type="reset" value="Reset">
+            </form>
+        </section>
+
+        <section id="keahlian">
+            <h3>Keahlian</h3>
+            <ul>
+                <li><strong>Web Development:</strong> HTML, CSS, JavaScript</li>
+                <li><strong>Desain Grafis:</strong> Adobe Photoshop, Illustrator</li>
+                <li><strong>Editing Video:</strong> Adobe Premiere Pro, After Effects</li>
+                <li><strong>Desain UI/UX:</strong> Figma, Sketch</li>
+                <li><strong>Fotografi:</strong> Canon, Sony</li>
+                <li><strong>Database:</strong> MySQL, PostgreSQL</li>
+                <li><strong>Bahasa Pemrograman:</strong> CPP, Java, Python</li>
+            </ul>
+
+            <label for="Kebahagian">Kebahagian:</label>
+            <meter id="Kebahagian" value="85" max="100">85%</meter><br>
+            <label for="Lelah">Kelelahan:</label>
+            <meter id="Lelah" value="30" max="100">30%</meter><br>
+            <label for="Kelaparan">Kelaparan:</label>
+            <meter id="Kelaparan" value="10" max="100">10%</meter>
+        </section>
+
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 - Rendy | Tugas Pemrograman Web</p>
+    </footer>
+
+</body>
+</html>
